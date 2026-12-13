@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-NLP%20%26%20LLMs-8A2BE2?style=for-the-badge" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Also-Computer%20Vision-00BFA6?style=for-the-badge" alt="CV"/>
-  <img src="https://img.shields.io/badge/Based%20in-İstanbul,%20TR-FF6B6B?style=for-the-badge" alt="Location"/>
+  <img src="https://img.shields.io/badge/NLP%20%26%20LLMs-8A2BE2?style=for-the-badge" alt="NLP and LLMs"/>
+  <img src="https://img.shields.io/badge/Computer%20Vision-00BFA6?style=for-the-badge" alt="Computer Vision"/>
+  <img src="https://img.shields.io/badge/İstanbul,%20TR-FF6B6B?style=for-the-badge" alt="Location"/>
 </p>
 
 ---
@@ -37,6 +37,7 @@ Final-year Software Engineering student focused on **natural language processing
 <p>
   <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -61,7 +62,7 @@ Final-year Software Engineering student focused on **natural language processing
 ### GitHub statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tia88na&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tia88na&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tia88na&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 </p>
 
