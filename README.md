@@ -17,7 +17,7 @@
 
 Final-year Software Engineering student focused on **natural language processing**, **large language models** and **applied machine learning**.
 
-- Currently developing **ClauseGuard**, an LLM-based contract risk analyzer, and a **warehouse digital twin** with autonomous robot optimization as my capstone project
+- Currently building a **warehouse digital twin** with autonomous robot optimization as my capstone project, and **ClauseGuard**, an LLM-based contract risk analyzer
 - Working with transformer fine-tuning, token classification and multilingual machine translation
 - Expanding my background in generative AI on Google Cloud and in software verification & validation
 - Open to internship and new-graduate opportunities in machine learning and software engineering
@@ -49,12 +49,12 @@ Final-year Software Engineering student focused on **natural language processing
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**ClauseGuard**](https://github.com/tia88na/ClauseGuard) | LLM-powered contract & rental agreement risk analyzer (two-stage Extractor + Critic) | Python · FastAPI · LLMs |
-| [**finer139-token-classification**](https://github.com/tia88na/finer139-token-classification) | Tagging numeric tokens in SEC filings with their XBRL entity type (139 classes, BIO) | Transformers · PyTorch |
-| [**ship-distance-estimation**](https://github.com/tia88na/ship-distance-estimation) | Ship detection, tracking and distance estimation from RGB + thermal video | Python · OpenCV |
 | [**glow-guide**](https://github.com/tia88na/glow-guide) | AR makeup coach with step-by-step guidance on a live camera face mesh | Flutter · MediaPipe |
+| [**ship-distance-estimation**](https://github.com/tia88na/ship-distance-estimation) | Ship detection, tracking and distance estimation from RGB + thermal video | Python · OpenCV |
+| [**finer139-token-classification**](https://github.com/tia88na/finer139-token-classification) | Tagging numeric tokens in SEC filings with their XBRL entity type (139 classes, BIO) | Transformers · PyTorch |
 | [**Patient-Zero**](https://github.com/tia88na/Patient-Zero) | Markov chain epidemic simulator with a Monte Carlo vaccination advisor | JavaScript |
 | [**nutrition-grade-predictor**](https://github.com/tia88na/nutrition-grade-predictor) | Predicting nutrition grades of packaged food from their nutrient values | Python · scikit-learn |
+| [**ClauseGuard**](https://github.com/tia88na/ClauseGuard) | LLM-powered contract & rental agreement risk analyzer (two-stage Extractor + Critic) | Python · FastAPI · LLMs |
 
 ---
 
